@@ -1,8 +1,8 @@
 {
   "app": "orbis-docs",
-  "version": "0.9.0",
-  "build": "f741ec1f0c65b655",
-  "commit": "7430a36439f6477cbe27544a2ef193d83b54c924",
+  "version": "0.10.1",
+  "build": "ed9bc0470185a127",
+  "commit": "a73f547c50a39a56ecedb7efef87a0a2682c1a4c",
   "dirty": false,
   "storage": {
     "settings": 1,
@@ -26,13 +26,13 @@
       "sha256": "d2f6cad33f191e65b68bd74e6d4f7708080a41b32db635866109df3090265d91",
       "bytes": 58964
     },
-    "assets/DocumentDialogs-DjSK1Fz1.js": {
-      "sha256": "e1774ec4663a83b2441f3d55123e6daa02a7a5c79f1a3dd14fd79737dbb3c182",
-      "bytes": 16513
+    "assets/DocumentDialogs-BEyxlpmP.js": {
+      "sha256": "4b0a5531110cf4b81e42b6bd50d1e368791d61a3f8da4dea29f4fbad80fb155e",
+      "bytes": 16271
     },
-    "assets/WordDialogs-BCnTGC3u.js": {
-      "sha256": "49d0fd05b7a0bcdf6e76cb9df0cf0daaaab67759145ef1fa6c2cc3d1336b803f",
-      "bytes": 7345
+    "assets/WordDialogs-lvbxdW0o.js": {
+      "sha256": "dbea218fd736d3138ad6b3c725f806cc6ee762a0271c833f87e36a3252bb847d",
+      "bytes": 9371
     },
     "assets/arimo-cyrillic-400-italic-BVlFap0Q.woff2": {
       "sha256": "cb8a10a790e569116f4d07f105fc05b933d0ed28836fb8361f52d35f9c3b88ad",
@@ -306,13 +306,13 @@
       "sha256": "e5dcf3de0782b2b03c7db87ceaa20e2e3bb2c8aa0c7e62e8a0f8104002c290dd",
       "bytes": 12780
     },
-    "assets/index-BNWH7QSt.js": {
-      "sha256": "c40a2d7e7e8cc905aa55de2d0e251fc80e954bd3dd4c3cc8907f63e9488fb971",
-      "bytes": 929029
+    "assets/index-BmqhLTZw.js": {
+      "sha256": "bde880a34fd34557a87c584e3e368a4363c60e87020e98539e77f044cc718d74",
+      "bytes": 1008699
     },
-    "assets/index-CUCfK5Vc.css": {
-      "sha256": "32d9a0d0afbe31fc1037cdf3c68c62de7735ecb33250c0221201a6b53149ba20",
-      "bytes": 71940
+    "assets/index-CQ98I639.css": {
+      "sha256": "cd0e4e38aab02fc40a31c46276f0947ad077e2ca93cbc9dfc63120f2b32b020b",
+      "bytes": 77180
     },
     "assets/tinos-cyrillic-400-italic-C11Jjx1B.woff2": {
       "sha256": "28677e3a7f6e4bc7c268fb0c4b78d255548e94c7e35978fe24f798f247eae47c",
@@ -471,7 +471,7 @@
       "bytes": 236
     },
     "index.html": {
-      "sha256": "6bb4e44eeec8fd774976cd97857128100c09b16563e11702d786508fd109c7ad",
+      "sha256": "a47ff6850220621e5695492996fb2f13f443504efe79b11c48e46768e0e5989e",
       "bytes": 930
     },
     "licences/Apache-2.0.txt": {
@@ -499,7 +499,7 @@
       "bytes": 371
     },
     "sw.js": {
-      "sha256": "b45d4df0bcc4af73f4cf8baba34e6300cccbc19fa11395dc91992e1cb464adbc",
+      "sha256": "d10a2cb611bf9e57d2d6712bd79ed61e3208f7abe7748c6cf2af6d222abc10cc",
       "bytes": 20275
     }
   }
