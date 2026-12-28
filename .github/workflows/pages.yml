@@ -1,0 +1,36 @@
+# Publishes release/site to GitHub Pages. Nothing is built here. Manual start only; own runner only.
+# Never add a pull_request or push trigger, and never a GitHub-hosted label.
+name: Publish Orbis Docs
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: false
+jobs:
+  publish: # one job: an ephemeral runner takes exactly one
+    if: github.repository_owner == 'siewen' && github.ref == 'refs/heads/main'
+    runs-on: [self-hosted, Windows, X64, orbis-pages]
+    timeout-minutes: 15
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
+      - name: Use Git Bash
+        shell: cmd
+        run: echo C:\Program Files\Git\bin>>"%GITHUB_PATH%"
+      - name: Verify every file against the release checksums
+        shell: bash
+        working-directory: release
+        run: |
+          sha256sum --check --strict --quiet SHA256SUMS
+          test "$(find site -type f | wc -l)" -eq "$(wc -l < SHA256SUMS)"
+      - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
+        with:
+          path: release/site
+      - id: deployment
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
