@@ -4,6 +4,7 @@
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
+  "file_handlers": [{ "action": "./", "accept": { "application/vnd.openxmlformats-officedocument.wordprocessingml.document": [".docx"], "application/vnd.ms-word.document.macroEnabled.12": [".docm"] } }],
   "background_color": "#f3f6f6",
   "theme_color": "#0d5c63",
   "icons": [

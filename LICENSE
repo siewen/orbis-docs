@@ -3,3 +3,5 @@ Copyright (c) 2026 Siewen. All rights reserved.
 The files in this repository are the compiled Orbis Docs application. No licence to copy, modify or redistribute them is granted, except as far as GitHub's Terms of Service require for a public repository.
 
 Included third-party components remain under their own licences: release/site/licences/ and release/licences.tsv.
+
+Those licences, not this statement, govern those components, and nothing here limits the rights they give. The restrictive terms above are Siewen's alone. The source code of citeproc-js (CPAL 1.0) is at release/site/licences/citeproc-source.js.txt; other source locations are given in release/site/licences/third-party.txt.

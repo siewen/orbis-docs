@@ -1,0 +1,52 @@
+{
+  "repository": "https://github.com/LibreOffice/dictionaries",
+  "commit": "79195b017e6d70151337856c59e7d13d311d6630",
+  "packing": "gzip, content unchanged",
+  "files": {
+    "en.aff.pack": {
+      "source": "en_US.aff",
+      "sha256": "e746c882dd6f303c2c46e7452804b9201115a6942cfeb15f18f8edf774d2e24e",
+      "bytes": 3205
+    },
+    "en.dic.pack": {
+      "source": "en_US.dic",
+      "sha256": "f0b1a234bd178bdd01875b2a392a9647f888b8fe879f79c52aae62c2759b3647",
+      "bytes": 551762
+    },
+    "en.thes.pack": {
+      "source": "th_en_US_v2.dat",
+      "sha256": "8a3e4637450b7277428da248f0a604b5c92942bc30507220c051181462340f39",
+      "bytes": 18553257
+    },
+    "fr.aff.pack": {
+      "source": "fr.aff",
+      "sha256": "c176610cd5dc4846806a65ddd029f422d87978bf58f224aa44222662a16a2de5",
+      "bytes": 199870
+    },
+    "fr.dic.pack": {
+      "source": "fr.dic",
+      "sha256": "b78a868e31dd6e373b6c3217969afb898a9acde828a5e7ef97308da42218c88c",
+      "bytes": 1236490
+    },
+    "fr.thes.pack": {
+      "source": "thes_fr.dat",
+      "sha256": "52efa736c37f98d7f0abfe5dd4345b6f712880ca0ca664c15a8168d9475a0b46",
+      "bytes": 4801627
+    },
+    "pl.aff.pack": {
+      "source": "pl_PL.aff",
+      "sha256": "82973651651aa930335c865b339b98db376ca3dbf3a661b70b9eeb71fdf41dca",
+      "bytes": 257542
+    },
+    "pl.dic.pack": {
+      "source": "pl_PL.dic",
+      "sha256": "c0848440599eb88e5aca500418d5f389e562ec2c157b63dbe39d354658ffba49",
+      "bytes": 5252096
+    },
+    "pl.thes.pack": {
+      "source": "th_pl_PL_v2.dat",
+      "sha256": "8f1e562647c9f3816fb760338ffa17df54bd13ae0150b07dd039b98c4e693bd1",
+      "bytes": 2679970
+    }
+  }
+}

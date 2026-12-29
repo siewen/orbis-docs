@@ -1,7 +1,6 @@
 package	version	licence	use
 @axe-core/playwright	4.14.1	MPL-2.0	build or test only
 @fontsource/arimo	6.0.1	OFL-1.1	shipped
-@fontsource/carlito	6.0.1	OFL-1.1	shipped
 @fontsource/tinos	6.0.1	OFL-1.1	shipped
 @internationalized/date	3.12.4	Apache-2.0	shipped
 @internationalized/number	3.6.10	Apache-2.0	shipped
@@ -60,11 +59,13 @@ clsx	2.1.1	MIT	shipped
 csstype	3.2.4	MIT	shipped
 detect-libc	2.1.2	Apache-2.0	build or test only
 es-module-lexer	2.3.2	MIT	build or test only
+espells	0.4.1	MPL 2.0	shipped
 estree-walker	3.0.3	MIT	build or test only
 expect-type	1.4.0	Apache-2.0	build or test only
 fdir	6.5.0	MIT	build or test only
 fflate	0.8.4	MIT	shipped
 fsevents	2.3.2	MIT	build or test only
+iterare	1.2.1	ISC	shipped
 lightningcss	1.33.0	MPL-2.0	build or test only
 lightningcss-android-arm64	1.33.0	MPL-2.0	build or test only
 lightningcss-darwin-arm64	1.33.0	MPL-2.0	build or test only
@@ -120,3 +121,9 @@ fsevents	2.3.3	MIT	build or test only
 vitest	5.1.2	MIT	build or test only
 w3c-keyname	2.2.8	MIT	shipped
 why-is-node-running	3.2.1	MIT	build or test only
+Caladea font	1.002	Apache-2.0	shipped
+Carlito font	1.104	OFL-1.1	shipped
+citation styles and locales	CSL project	CC-BY-SA-3.0	shipped
+English dictionary and thesaurus	LibreOffice 79195b0	SCOWL terms; WordNet	shipped
+French dictionary and thesaurus	LibreOffice 79195b0	MPL-2.0; LGPL-2.1-or-later	shipped
+Polish dictionary and thesaurus	LibreOffice 79195b0	Apache-2.0 (elected); LGPL-2.1	shipped
