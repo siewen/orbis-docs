@@ -1,8 +1,8 @@
 {
   "app": "orbis-docs",
-  "version": "0.11.0",
-  "build": "29a5dae3f8a1b3a3",
-  "commit": "04cfdb026fb0aced54cef3904b1a93d244bec2db",
+  "version": "0.12.0",
+  "build": "6fc53609d803a80a",
+  "commit": "18e00d6655dc800fafc56d6f067e5762b815e388",
   "dirty": false,
   "storage": {
     "settings": 1,
@@ -26,13 +26,17 @@
       "sha256": "d2f6cad33f191e65b68bd74e6d4f7708080a41b32db635866109df3090265d91",
       "bytes": 58964
     },
-    "assets/DocumentDialogs-B5_o3jwx.js": {
-      "sha256": "649a69b43e4c6e13a8f14eed84334447de1a93cdf3a72886cdbcc216710525ac",
-      "bytes": 18844
+    "assets/DocumentDialogs-CpCco0ou.js": {
+      "sha256": "ebf0c951068cf1ebac4980d54c7f3b243453c18f5ac9db1d59e892147a874905",
+      "bytes": 18838
     },
-    "assets/WordDialogs-DcA_o6X8.js": {
-      "sha256": "b4f71b3cdf55dd56df2253f9ea04c1275055fa03e1e60da6bbd81e33534b5fff",
-      "bytes": 30653
+    "assets/ObjectDialogs-Cx55vEMz.js": {
+      "sha256": "7a8abae3232175c0e0704d61c6f962458b924c44e079c5f201a7d94b13921147",
+      "bytes": 23041
+    },
+    "assets/WordDialogs-7FFMPFa5.js": {
+      "sha256": "64045ed4daf5bddf52f79247b75adf0667a155d5a2c2077ce8e2486042dbc5dc",
+      "bytes": 30660
     },
     "assets/arimo-cyrillic-400-italic-BVlFap0Q.woff2": {
       "sha256": "cb8a10a790e569116f4d07f105fc05b933d0ed28836fb8361f52d35f9c3b88ad",
@@ -306,13 +310,13 @@
       "sha256": "e5dcf3de0782b2b03c7db87ceaa20e2e3bb2c8aa0c7e62e8a0f8104002c290dd",
       "bytes": 12780
     },
-    "assets/index-BkxERYtz.js": {
-      "sha256": "dd490b78444c1f92797fffaa8f30614f07bbc34ff8db488027b9fecd7e41eec7",
-      "bytes": 1068467
+    "assets/index-Cerb6Zyo.css": {
+      "sha256": "7eaf815d8ee54ac0081fa043d53bc55ac351f9e120db3336700a64109b7f65e9",
+      "bytes": 82448
     },
-    "assets/index-CyxgqBj_.css": {
-      "sha256": "2f097fd25d3431fa1d670b7e8cfe3dce562ee045314137d2bf672125d10e7cbc",
-      "bytes": 79689
+    "assets/index-DkKsrIka.js": {
+      "sha256": "dc963fdf627882bb8541ad7bd138904b2908640a185c8ac3a9f1fdcece14c686",
+      "bytes": 1155537
     },
     "assets/tinos-cyrillic-400-italic-C11Jjx1B.woff2": {
       "sha256": "28677e3a7f6e4bc7c268fb0c4b78d255548e94c7e35978fe24f798f247eae47c",
@@ -471,7 +475,7 @@
       "bytes": 236
     },
     "index.html": {
-      "sha256": "6765092a821d7037655dbd2db3d9cb66daee937149a5c1c305b1fb2361797264",
+      "sha256": "c696e9607a2f2b3e5cb9a6601ef71961e93455de58b0143cc4751e8328d7fd9d",
       "bytes": 930
     },
     "licences/Apache-2.0.txt": {
@@ -499,8 +503,8 @@
       "bytes": 371
     },
     "sw.js": {
-      "sha256": "29d97e4ab166aaeea1abb8dba67bc92e0aff95f0b47f350ed086acf262682311",
-      "bytes": 20275
+      "sha256": "891b79118005a2572676b88ff70e3c9366dc3e1a0342cbe46d7f08cf28c60a38",
+      "bytes": 20377
     }
   }
 }
