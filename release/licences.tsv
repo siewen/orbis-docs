@@ -54,6 +54,7 @@ aria-hidden	1.2.6	MIT	shipped
 assertion-error	2.0.1	MIT	build or test only
 axe-core	4.14.1	MPL-2.0	build or test only
 chai	6.3.0	MIT	build or test only
+citeproc	2.5.0	CPAL-1.0 OR AGPL-1.0	shipped
 client-only	0.0.1	MIT	shipped
 clsx	2.1.1	MIT	shipped
 csstype	3.2.4	MIT	shipped

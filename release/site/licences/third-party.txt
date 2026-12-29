@@ -1375,6 +1375,33 @@ SOFTWARE.
 
 ------------------------------------------------------------------------
 
+citeproc 2.5.0 — CPAL-1.0 OR AGPL-1.0
+
+Copyright (c) 2009-2019 Frank Bennett
+
+	This program is free software: you can redistribute it and/or
+	modify it under EITHER
+
+      * the terms of the Common Public Attribution License (CPAL) as
+	    published by the Open Source Initiative, either version 1 of
+	    the CPAL, or (at your option) any later version; OR
+
+      * the terms of the GNU Affero General Public License (AGPL)
+        as published by the Free Software Foundation, either version
+        3 of the AGPL, or (at your option) any later version.
+
+	This program is distributed in the hope that it will be useful,
+	but WITHOUT ANY WARRANTY; without even the implied warranty of
+	MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU
+	Affero General Public License for more details.
+
+	You should have received copies of the Common Public Attribution
+    License and of the GNU Affero General Public License along with
+    this program.  If not, see <https://opensource.org/licenses/> or
+    <http://www.gnu.org/licenses/> respectively.
+
+------------------------------------------------------------------------
+
 client-only 0.0.1 — MIT
 
 (the package ships no licence file)
@@ -2493,3 +2520,29 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
+
+------------------------------------------------------------------------
+
+CITATION SOFTWARE AND STYLES
+
+citeproc-js 2.5.0. Copyright (c) 2009-2019 Frank Bennett.
+Offered by its author under CPAL 1.0 or AGPL 3; used here under the Common Public Attribution License 1.0 only.
+Full licence text: licences/CPAL-1.0.txt, next to this file.
+SOURCE CODE: the Source Code version of citeproc-js is available under the terms of CPAL 1.0, included with this application as licences/citeproc-source.js.txt.
+No modification was made to it. The build packs it, with the rest of the application, into a compact form.
+Original: https://github.com/Juris-M/citeproc-js
+
+Citation Style Language styles and locales, from https://github.com/citation-style-language
+Licensed Creative Commons Attribution-ShareAlike 3.0 Unported. Full licence text: licences/CC-BY-SA-3.0.txt.
+No modification was made to these works:
+  apa.csl: APA Style 7th edition. Credited in the file: Brenton M. Wiernik, Andrew Dunning, Jay Pfaffman
+  chicago-author-date.csl: Chicago Manual of Style 18th edition (author-date). Credited in the file: Andrew Dunning
+  chicago-notes-bibliography.csl: Chicago Manual of Style 18th edition (notes and bibliography). Credited in the file: Andrew Dunning
+  harvard-cite-them-right.csl: Cite Them Right 12th edition (author-date/Harvard). Credited in the file: Patrick O'Brien
+  ieee.csl: IEEE Reference Guide version 11.29.2023. Credited in the file: Michael Berkowitz, Julian Onions, Rintze Zelle, Stephen Frank, Sebastian Karcher, Giuseppe Silano, Patrick O'Brien, Brenton M. Wiernik, Oliver Couch, Andrew Dunning, Vincent Schmitt
+  locales-en-GB.xml: CSL locale terms. Credited in the file: Andrew Dunning, Sebastian Karcher, Rintze M. Zelle
+  locales-en-US.xml: CSL locale terms. Credited in the file: Andrew Dunning, Sebastian Karcher, Rintze M. Zelle, Denis Meier, Brenton M. Wiernik
+  locales-fr-FR.xml: CSL locale terms. Credited in the file: Grégoire Colly, Collectif Zotero francophone
+  locales-pl-PL.xml: CSL locale terms. Credited in the file: pAo, Michal, Pendzoncymisio, Natalia L, Kacper Kłosowski
+  modern-language-association.csl: MLA Handbook 9th edition (in-text citations). Credited in the file: Sebastian Karcher, Andrew Dunning, Patrick O'Brien
+  nlm-citation-sequence.csl: NLM/Vancouver: Citing Medicine 2nd edition (citation-sequence). Credited in the file: Michael Berkowitz, Andrew Dunning, Petr Hlustik, Sebastian Karcher, Charles Parnot, Sean Takats
